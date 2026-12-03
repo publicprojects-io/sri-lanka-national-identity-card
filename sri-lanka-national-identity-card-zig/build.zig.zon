@@ -1,0 +1,16 @@
+.{
+    .name = .sri_lanka_national_identity_card,
+    .version = "0.1.0",
+    .fingerprint = 0x04930769aa07e5fc, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}
