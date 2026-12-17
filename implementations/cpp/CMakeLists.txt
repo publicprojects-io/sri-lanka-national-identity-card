@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(sri_lanka_national_identity_card
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the National Identity Card Number (NIC) of Sri Lanka"
   HOMEPAGE_URL "https://github.com/publicprojects-io/sri-lanka-national-identity-card/tree/main/implementations/cpp"
   LANGUAGES CXX)

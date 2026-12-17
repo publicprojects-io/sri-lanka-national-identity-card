@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::sri_lanka_na
 include(FetchContent)
 FetchContent_Declare(sri_lanka_national_identity_card
   GIT_REPOSITORY https://github.com/publicprojects-io/sri-lanka-national-identity-card.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(sri_lanka_national_identity_card)
 target_link_libraries(your_target PRIVATE publicprojects::sri_lanka_national_identity_card)

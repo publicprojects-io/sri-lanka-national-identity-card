@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Identity Card Number (NIC) (Sri Lanka)"
 identifier: sri-lanka-national-identity-card
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -169,5 +169,5 @@ function field(s):
 
 ## Source
 
-The reference implementation is section `sri-lanka-national-identity-card` of `generator/defs/sri-lanka-national-identity-card/defs/rust.rs` in the Rust
+The reference implementation is section `sri-lanka-national-identity-card` of `sri-lanka-national-identity-card/defs/rust.rs` in the Rust
 generator, emitted as the crate [`sri-lanka-national-identity-card`](https://github.com/publicprojects-io/sri-lanka-national-identity-card/tree/main/implementations/rust).

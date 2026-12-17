@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `sri_lanka_national_identity_card`:
 
 ```sh
-zig fetch --save=sri_lanka_national_identity_card https://github.com/publicprojects-io/sri-lanka-national-identity-card/releases/download/implementations/zig/v0.1.0/sri-lanka-national-identity-card-with-zig-0.1.0.tar.gz
+zig fetch --save=sri_lanka_national_identity_card https://github.com/publicprojects-io/sri-lanka-national-identity-card/releases/download/implementations/zig/v0.1.1/sri-lanka-national-identity-card-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

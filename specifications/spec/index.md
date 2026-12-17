@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Identity Card Number (NIC) (Sri Lanka)"
 identifier: sri-lanka-national-identity-card
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Identity Card Number (NIC) — ජාතික හැඳුනුම්පත / தேசிய அடையாள அட்டை (National Identity Card number) |
 | Country | Sri Lanka (ශ්‍රී ලංකා / இலங்கை (Śrī Laṅkā / Ilaṅkai)), ISO 3166 code `LK` |
 | Slug | `sri-lanka-national-identity-card` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`sri-lanka-national-identity-card`](https://github.com/publicprojects-io/sri-lanka-national-identity-card/tree/main/implementations/rust) (Rust) |
 
