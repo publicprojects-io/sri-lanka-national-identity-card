@@ -1,0 +1,57 @@
+{
+  "identifier": "sri-lanka-national-identity-card",
+  "crate": "sri-lanka-national-identity-card",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "742192757V",
+      "expected": "Ok",
+      "compact": "742192757V"
+    },
+    {
+      "id": "TV-2",
+      "input": "197419202757",
+      "expected": "Ok",
+      "compact": "197419202757"
+    },
+    {
+      "id": "TV-3",
+      "input": "743992757V",
+      "expected": "Date",
+      "compact": "743992757V"
+    },
+    {
+      "id": "TV-4",
+      "input": "742192757Q",
+      "expected": "Structure",
+      "compact": "742192757Q"
+    },
+    {
+      "id": "TV-5",
+      "input": "742192757",
+      "expected": "Length",
+      "compact": "742192757"
+    },
+    {
+      "id": "TV-6",
+      "input": "§42192757V",
+      "expected": "Characters",
+      "compact": "§42192757V"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "742192757V",
+      "compact": "742192757V"
+    }
+  ]
+}

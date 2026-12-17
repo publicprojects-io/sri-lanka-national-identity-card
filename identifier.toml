@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "sri-lanka-national-identity-card"
+crate = "sri-lanka-national-identity-card"
+owner_team = "publicprojects-io/sri-lanka-national-identity-card-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "ශ්‍රී ලංකා / இலங்கை (Śrī Laṅkā / Ilaṅkai)"
+name_en = "Sri Lanka"
+iso = "LK"
+
+[identifier]
+name = "ජාතික හැඳුනුම්පත / தேசிய அடையாள அட்டை (National Identity Card number)"
+name_en = "National Identity Card Number (NIC)"
+reference_title = "National identity card (Sri Lanka)"
+reference_url = "https://en.wikipedia.org/wiki/National_identity_card_(Sri_Lanka)"
+description = "Two forms. Before 2016: nine digits and a letter, V or X (742192757V): the two-digit year of birth, the day of the year (with 500 added for women), a serial and a check digit. Since 2016: twelve digits (197419202757): the four-digit year of birth, the same day of the year, a four-digit serial and the check digit. The check-digit algorithm is not published."
+where_found = "Printed on the National Identity Card issued by the Department for Registration of Persons, and asked for by banks, employers and state services."
+format = "Two forms. Before 2016: nine digits and a letter, V or X (742192757V): the two-digit year of birth, the day of the year (with 500 added for women), a serial and a check digit. Since 2016: twelve digits (197419202757): the four-digit year of birth, the same day of the year, a four-digit serial and the check digit. The check-digit algorithm is not published."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "no-check"
+detail = "The check-digit algorithm is not published (the component documentation says so), so only a date rule could be checked."
